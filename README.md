@@ -1,7 +1,17 @@
-# Grand Luxury Tree v17.6.5 · 飞书文档代码抓取与运行记录
+# Grand Luxury Tree v17.6.5 · Noël 奢华圣诞树（3D 粒子流光 + 手势互动 + 手机适配）
 
-- 仓库：https://github.com/Hwescon/christmas-tree-v17.6
-- 在线直接玩（GitHub Pages，需允许摄像头 + 能访问 jsdelivr）：https://hwescon.github.io/christmas-tree-v17.6/
+- 在线直接玩（支持电脑/手机，GitHub Pages HTTPS）：https://h99663300h-bit.github.io/christmas-tree-v17.6/
+- 当前仓库：https://github.com/h99663300h-bit/christmas-tree-v17.6
+- 上游来源：https://github.com/Hwescon/christmas-tree-v17.6
+
+## 视觉与动画升级（Noël Edition）
+
+- **8 角立体星冠**：双层交错晶星 + 双逆向旋转星轨光环 + 十字星芒辉光
+- **双螺旋流光丝带**：Custom GLSL Shader 驱动的动态上升流光粒子流 + 连续丝绸光带
+- **漩涡星云形变**：聚合/散开切换时粒子沿螺旋漩涡轨迹飞舞，支持点击/轻触画面触发星光波纹
+- **上升金粉散景 & 树底星轨光环**：持续飘升的柔和散景粒子、底部星轨魔法盘、6 个奢华礼物盒与夜空流星
+- **三套氛围主题一键切换**：祖母绿金 / 极光冰蓝 / 玫瑰粉金
+- **音乐律动**：上传背景音乐后，树冠星芒、流光波纹与底座光环随低频节奏律动
 
 来源：https://my.feishu.cn/wiki/XJlawBeOOiBFStk7yAfcYYcXngk
 文档标题：**12.13号圣诞树代码🎄V17.6版本**
